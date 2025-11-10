@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+body {
+  font-family: 'Assistant', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.swiper {
+  padding-bottom: 40px; /* add space for dots */
+}
+/*  
+:root {
+  --textPrimaryColor : #3e4152;
+} */
+
+.textPrimaryColor{
+  color : #3e4152;
+}
+
+
+
+.custom-pink-slider .ant-slider-track {
+  background-color: #ec4899 !important; /* pink-500 */
+}
+
+.custom-pink-slider .ant-slider-handle::after {
+  box-shadow: 0 0 0 2px #ec4899 !important;
+  border-color: #ec4899 !important;
+}
+
+.custom-pink-slider .ant-slider-handle:hover::after {
+  box-shadow: 0 0 0 4px #f9a8d4 !important; /* pink-300 hover glow */
+}

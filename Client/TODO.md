@@ -1,0 +1,5 @@
+- Add smooth transitions to hover effects in navbar using Tailwind CSS
+  - [x] Add transition classes to menu item spans for smooth border appearance
+  - [x] Add transition classes to mega menu divs for smooth fade-in/out
+  - [x] Add transition to overlay
+  - Test the changes
